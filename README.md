@@ -36,5 +36,5 @@ I used AI tools, such as Gemini, claude as a learning aid while working on these
 ---
 
 ## Link to the Project Notebooks <br>
-[Link to Project on Google]: (https://drive.google.com/drive/folders/1qi3wRzbI3Dz8-mTa17NgtNPMtxY_QWqg?dmr=1&ec=wgc-drive-globalnav-goto)
-https://drive.google.com/drive/folders/1qi3wRzbI3Dz8-mTa17NgtNPMtxY_QWqg?dmr=1&ec=wgc-drive-globalnav-goto
+[Link to Project on Google]: (https://drive.google.com/drive/folders/1qi3wRzbI3Dz8-mTa17NgtNPMtxY_QWqg?usp=sharing)
+https://drive.google.com/drive/folders/1qi3wRzbI3Dz8-mTa17NgtNPMtxY_QWqg?usp=sharing
